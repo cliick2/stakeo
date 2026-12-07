@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stakeo — Plan Your Learning & Career Path | Free Educational Guide</title>
+<meta name="description" content="Stakeo is an independent educational guide to choosing a career direction, building skills, studying effectively, and preparing resumes and interviews. Free, practical, no guarantees.">
+<meta property="og:title" content="Stakeo — Plan Your Learning & Career Path">
+<meta property="og:description" content="Practical, honest guidance on career direction, skill building, study habits and job-search basics.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"Stakeo — Plan Your Learning & Career Path","description":"Educational guide to career direction, skill building, study habits and job-search basics.","publisher":{"@type":"Organization","name":"Stakeo"}}
+</script>
+<style>
+:root{--ink:#14123a;--indigo:#3b34e0;--indigo-d:#27219f;--lime:#c6f432;--paper:#f6f5ff;--card:#fff;--mute:#5b5a7a;--line:#e1e0f3;--r:22px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px}
+a{color:var(--indigo)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:0;z-index:50;background:rgba(246,245,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;letter-spacing:-.5px;color:var(--ink);text-decoration:none}
+.logo svg{width:34px;height:34px}
+.nav nav{display:flex;gap:22px;font-size:15px}
+.nav nav a{color:var(--ink);text-decoration:none;font-weight:600}
+.nav nav a:hover{color:var(--indigo)}
+.btn{display:inline-block;background:var(--lime);color:var(--ink);font-weight:800;padding:14px 26px;border-radius:999px;text-decoration:none;border:2px solid var(--ink);transition:transform .15s,box-shadow .15s;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
+.btn.alt{background:#fff}
+.hero{padding:70px 0 40px}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.tag{display:inline-block;background:var(--ink);color:var(--lime);font-size:13px;font-weight:700;padding:6px 14px;border-radius:999px;letter-spacing:.5px;text-transform:uppercase}
+h1{font-size:clamp(36px,5.4vw,62px);line-height:1.05;letter-spacing:-1.8px;margin:18px 0}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--lime) 62%)}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:560px}
+.hero .cta{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+.hero figure{border-radius:var(--r);overflow:hidden;border:2px solid var(--ink);box-shadow:10px 10px 0 var(--indigo);background:#ddd}
+.hero figure img{width:100%;display:block;aspect-ratio:4/5;object-fit:cover}
+figcaption{font-size:12px;color:var(--mute);padding:8px 12px;background:#fff}
+section{padding:60px 0}
+.eyebrow{color:var(--indigo);font-weight:800;font-size:14px;letter-spacing:1px;text-transform:uppercase}
+h2{font-size:clamp(28px,3.6vw,42px);letter-spacing:-1px;line-height:1.12;margin:8px 0 14px}
+.sub{color:var(--mute);max-width:680px;margin-bottom:30px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
+.cell{background:var(--card);border:2px solid var(--ink);border-radius:var(--r);padding:26px}
+.cell h3{font-size:21px;margin-bottom:8px;letter-spacing:-.3px}
+.cell p{color:var(--mute);font-size:16px}
+.c2{grid-column:span 2}.c3{grid-column:span 3}.c4{grid-column:span 4}
+.cell.dark{background:var(--ink);color:#fff}.cell.dark p{color:#c9c8ee}
+.cell.ind{background:var(--indigo);color:#fff}.cell.ind p{color:#dcdbff}
+.cell.lime{background:var(--lime)}.cell.lime p{color:#2c3a00}
+.num{font-size:44px;font-weight:800;letter-spacing:-2px;line-height:1}
+.ic{font-size:30px;margin-bottom:10px}
+.prose{max-width:780px}
+.prose h3{font-size:24px;margin:34px 0 10px;letter-spacing:-.4px}
+.prose p{margin-bottom:16px;color:#2d2b55}
+.prose ul,.prose ol{margin:0 0 18px 22px;color:#2d2b55}
+.prose li{margin-bottom:8px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.photo{border-radius:var(--r);overflow:hidden;border:2px solid var(--ink);background:#ddd}
+.photo img{width:100%;display:block}
+/* picker */
+.picker{background:#fff;border:2px solid var(--ink);border-radius:var(--r);padding:28px;box-shadow:8px 8px 0 var(--lime)}
+.picker h3{margin-bottom:6px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.chip{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer;font-family:inherit;font-size:15px;color:var(--ink)}
+.chip.on{background:var(--indigo);color:#fff}
+.result{background:var(--paper);border-radius:16px;padding:20px;margin-top:10px;min-height:150px}
+.result h4{font-size:20px;margin-bottom:6px}
+.result ul{margin:8px 0 0 20px}
+.result .note{font-size:13px;color:var(--mute);margin-top:12px}
+/* steps */
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:20px 22px 20px 74px;position:relative}
+.step:before{counter-increment:s;content:counter(s);position:absolute;left:18px;top:18px;width:42px;height:42px;border-radius:50%;background:var(--lime);border:2px solid var(--ink);font-weight:800;display:grid;place-items:center;font-size:18px}
+.step h3{font-size:19px}.step p{color:var(--mute);font-size:16px}
+/* faq */
+details{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:16px 20px;margin-bottom:12px}
+summary{font-weight:700;cursor:pointer;font-size:17px}
+details p{margin-top:10px;color:var(--mute)}
+.disc{background:#fff8d6;border:2px solid #d9b800;border-radius:var(--r);padding:24px;font-size:15px;color:#4a3f00}
+.disc h3{margin-bottom:8px;font-size:18px}
+.disc p{margin-bottom:8px}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+footer{background:var(--ink);color:#c9c8ee;padding:46px 0 26px;margin-top:40px;font-size:14px}
+footer a{color:var(--lime)}
+footer .row{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between;margin-bottom:24px}
+footer .links{display:flex;gap:20px;flex-wrap:wrap}
+#cookie{position:fixed;left:16px;right:16px;bottom:16px;max-width:560px;background:#fff;border:2px solid var(--ink);border-radius:16px;padding:16px 18px;z-index:99;display:none;font-size:14px;box-shadow:6px 6px 0 var(--indigo)}
+#cookie .b{margin-top:10px;display:flex;gap:10px}
+#cookie button{padding:8px 18px;font-size:14px}
+@media(max-width:860px){
+ .hero .grid,.split{grid-template-columns:1fr}
+ .bento{grid-template-columns:1fr 1fr}.c2,.c3,.c4{grid-column:span 2}
+ .nav nav{display:none}
+ .contact{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Stakeo home">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#3b34e0"/><path d="M12 27l8-16 8 16" fill="none" stroke="#c6f432" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="27" r="2.6" fill="#fff"/></svg>
+   Stakeo
+  </a>
+  <nav>
+   <a href="#why">Why Stakeo</a><a href="#direction">Direction</a><a href="#skills">Skills</a><a href="#study">Study</a><a href="#jobs">Job search</a><a href="#faq">FAQ</a>
+  </nav>
+  <a class="btn" href="#picker" style="padding:9px 18px;font-size:14px">Try the planner</a>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap grid">
+  <div>
+   <span class="tag">Education · Career · Skills</span>
+   <h1>Put a <em>stake</em> in your own future, one clear step at a time.</h1>
+   <p class="lead">Stakeo is a free, independent educational guide. It helps students and working adults choose a direction, build useful skills, study more effectively, and prepare for applications — with honest advice and no hype.</p>
+   <div class="cta">
+    <a class="btn" href="#picker">Explore a learning path</a>
+    <a class="btn alt" href="#direction">Read the guide</a>
+   </div>
+   <p style="font-size:13px;color:var(--mute);margin-top:18px">Educational information only. We do not offer jobs, admissions, loans or guaranteed outcomes.</p>
+  </div>
+  <figure>
+   <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Long_Room_Interior,_Trinity_College_Dublin,_Ireland_-_Diliff.jpg?width=900" alt="The Long Room library at Trinity College Dublin" onerror="this.parentNode.style.display='none'">
+   <figcaption>The Long Room, Trinity College Dublin. Photo: Diliff, Wikimedia Commons (CC BY-SA).</figcaption>
+  </figure>
+ </div>
+</div>
+
+<section id="why">
+ <div class="wrap">
+  <div class="eyebrow">Why Stakeo</div>
+  <h2>A calmer way to plan learning and work</h2>
+  <p class="sub">Most career advice is either vague motivation or a sales pitch. Stakeo focuses on the thinking process: how to compare options, test an interest cheaply, and build evidence of ability over time.</p>
+  <div class="bento">
+   <div class="cell ind c4"><div class="ic">🧭</div><h3>Direction before speed</h3><p>Moving fast in the wrong direction is expensive. We show you how to run small experiments — a short course, a project, a conversation with someone in the field — before you commit months or money.</p></div>
+   <div class="cell lime c2"><div class="num">4</div><h3>Core pillars</h3><p>Direction, skills, study habits, job-search basics.</p></div>
+   <div class="cell c2"><div class="ic">🧱</div><h3>Skills that stack</h3><p>Foundations such as writing, numeracy, and communication help in almost any role.</p></div>
+   <div class="cell c2"><div class="ic">⏱️</div><h3>Realistic routines</h3><p>Small, repeatable study blocks beat occasional all-night efforts.</p></div>
+   <div class="cell dark c2"><div class="ic">🤝</div><h3>Honest by design</h3><p>No income promises, no fake testimonials, no pressure.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="picker">
+ <div class="wrap split">
+  <div class="prose">
+   <div class="eyebrow">Interactive planner</div>
+   <h2>Pick an interest, get a starter learning outline</h2>
+   <p>This small tool runs entirely in your browser and stores nothing. Choose the area you are curious about and see a sample outline of topics, practice ideas and questions to ask yourself. It is a starting point for your own research, not a prediction of any result.</p>
+   <p>Real decisions should also draw on official course information, teachers, counselors and people already working in the field.</p>
+  </div>
+  <div class="picker">
+   <h3>Learning path planner</h3>
+   <div class="chips" id="chips"></div>
+   <div class="result" id="result"></div>
+  </div>
+ </div>
+</section>
+
+<section id="direction" style="background:#fff;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)">
+ <div class="wrap split">
+  <div class="prose">
+   <div class="eyebrow">Part 1</div>
+   <h2>Choosing a career direction</h2>
+   <p>Few people pick a path once and never change it. A more useful goal is to choose a sensible next step that teaches you something. Here is a simple framework many career counselors use in some form.</p>
+   <h3>Look at four overlapping questions</h3>
+   <ul>
+    <li><strong>Interests:</strong> What topics do you read about voluntarily? What problems do you enjoy thinking through?</li>
+    <li><strong>Strengths:</strong> What do others ask you for help with? Which tasks feel easier to you than to most people?</li>
+    <li><strong>Values:</strong> Do you want stability, creativity, independence, helping others, or something else? Be honest about trade-offs.</li>
+    <li><strong>Practical reality:</strong> Time, finances, location, family responsibilities and local demand all matter.</li>
+   </ul>
+   <h3>Test cheaply before committing</h3>
+   <p>Try a free introductory lesson, volunteer for a week, shadow someone, or build a tiny project. If the work still interests you after the novelty fades, that is useful information. If it does not, you learned that cheaply.</p>
+   <h3>Research the field from several sources</h3>
+   <p>Look at official labour statistics from your country, university program pages, professional associations, and job descriptions across different employers. Compare what the day-to-day work looks like, the typical entry routes, and which qualifications are genuinely required rather than merely common.</p>
+  </div>
+  <div>
+   <div class="photo">
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/LOC_Main_Reading_Room_Highsmith.jpg?width=900" alt="Main Reading Room of the Library of Congress" onerror="this.parentNode.style.display='none'">
+    <figcaption>Main Reading Room, Library of Congress. Photo: Carol M. Highsmith, Wikimedia Commons (public domain).</figcaption>
+   </div>
+   <div class="cell lime" style="margin-top:18px"><h3>Quick self-check</h3><p>Write down three things you enjoyed doing last month, and for each one, what exactly you enjoyed. Patterns often point toward directions worth exploring.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="skills">
+ <div class="wrap">
+  <div class="eyebrow">Part 2</div>
+  <h2>Building skills that last</h2>
+  <p class="sub">Specific tools change quickly. The habits behind learning them change much more slowly.</p>
+  <div class="bento">
+   <div class="cell c3"><h3>Transferable skills</h3><p>Clear writing, structured thinking, basic data literacy, time management, teamwork and the ability to explain an idea simply. These appear in job descriptions across industries and compound over time.</p></div>
+   <div class="cell c3"><h3>Technical skills</h3><p>Choose one area at a time. Learn the fundamentals first, then apply them in a small project. A finished project teaches more than five unfinished courses.</p></div>
+   <div class="cell dark c2"><h3>Learn by building</h3><p>Turn every topic into something visible: a short report, a spreadsheet model, a small app, a presentation, a portfolio piece.</p></div>
+   <div class="cell c2"><h3>Get feedback</h3><p>Show your work to teachers, mentors or peers. Specific feedback is one of the fastest ways to improve.</p></div>
+   <div class="cell ind c2"><h3>Keep a log</h3><p>Record what you learned each week. It builds confidence and gives you real material for resumes and interviews.</p></div>
+  </div>
+  <div class="prose" style="margin-top:34px">
+   <h3>A simple 90-day skill sprint</h3>
+   <ol>
+    <li><strong>Days 1–7:</strong> Define a narrow goal, such as "build and explain a basic budget spreadsheet." Collect two or three reputable learning resources.</li>
+    <li><strong>Days 8–60:</strong> Study in short, regular sessions. After each session write three sentences summarising what you can now do.</li>
+    <li><strong>Days 61–80:</strong> Build one real project using what you learned. Keep scope small enough to finish.</li>
+    <li><strong>Days 81–90:</strong> Share it for feedback, write a short reflection, and decide what to learn next.</li>
+   </ol>
+   <p>Timelines vary from person to person; treat this as a template to adapt, not a rule.</p>
+  </div>
+ </div>
+</section>
+
+<section id="study" style="background:var(--ink);color:#fff">
+ <div class="wrap">
+  <div class="eyebrow" style="color:var(--lime)">Part 3</div>
+  <h2>Study habits backed by learning research</h2>
+  <p class="sub" style="color:#c9c8ee">Cognitive science has studied how people learn for decades. These techniques are widely discussed in educational psychology and are easy to try.</p>
+  <div class="steps" style="color:var(--ink)">
+   <div class="step"><h3>Retrieval practice</h3><p>Close the book and try to recall what you just studied. Testing yourself strengthens memory more than rereading does.</p></div>
+   <div class="step"><h3>Spaced repetition</h3><p>Review material at increasing intervals — for example after a day, a few days, and a week — instead of cramming once.</p></div>
+   <div class="step"><h3>Interleaving</h3><p>Mix different problem types in one session. It feels harder but helps you choose the right method on a real exam or task.</p></div>
+   <div class="step"><h3>Explain it simply</h3><p>Teach the idea aloud as if to a beginner. Gaps in your explanation show you what to revisit.</p></div>
+   <div class="step"><h3>Protect sleep and breaks</h3><p>Rest supports memory and focus. Short breaks between focused blocks, such as 25 to 50 minutes, work well for many learners.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="jobs">
+ <div class="wrap split">
+  <div class="prose">
+   <div class="eyebrow">Part 4</div>
+   <h2>Resumes, interviews and applications</h2>
+   <p>A resume is a short, honest summary that helps a reader decide whether to talk with you. Clarity matters more than decoration.</p>
+   <h3>Resume basics</h3>
+   <ul>
+    <li>Keep it to one or two pages, with a clean, readable layout.</li>
+    <li>Lead each bullet with an action and add context: what you did, how, and what changed.</li>
+    <li>Tailor the top section to the role you are applying for, using terms from the job description where they are truthful.</li>
+    <li>Include projects, coursework and volunteering if you have little paid experience.</li>
+    <li>Proofread carefully, then ask someone else to read it.</li>
+   </ul>
+   <h3>Preparing for interviews</h3>
+   <p>Research the organisation, re-read the job description, and prepare short stories from your experience using a simple structure: situation, task, action, result. Prepare two or three thoughtful questions of your own. Practice aloud, not only in your head.</p>
+   <h3>Staying realistic</h3>
+   <p>Hiring depends on many factors outside your control, including budgets, timing and other candidates. Treat each application as practice, keep notes on what you learn, and be cautious of anyone who promises guaranteed jobs, guaranteed salaries or fast results for a fee.</p>
+  </div>
+  <div class="cell lime" style="position:sticky;top:90px">
+   <h3>Spotting misleading offers</h3>
+   <p>Be careful if an offer: asks you to pay upfront for a "guaranteed" job; promises specific income; pressures you to decide immediately; or asks for sensitive documents before any real interview. Check employers and training providers through official or well-known sources.</p>
+  </div>
+ </div>
+</section>
+
+<section id="faq" style="background:#fff;border-top:2px solid var(--ink)">
+ <div class="wrap prose" style="max-width:820px">
+  <div class="eyebrow">FAQ</div>
+  <h2>Common questions</h2>
+  <details><summary>Is Stakeo a school, employer or recruitment agency?</summary><p>No. Stakeo is an independent educational information page. We do not enroll students, hire people, place candidates or process applications.</p></details>
+  <details><summary>Does Stakeo guarantee jobs, grades or income?</summary><p>No. Outcomes depend on many personal and external factors. Nothing on this page is a promise or prediction of results.</p></details>
+  <details><summary>Is it free?</summary><p>The content on this page is free to read. If we ever link to third-party courses or tools, we will clearly say so and disclose any relationship.</p></details>
+  <details><summary>Do you collect personal data?</summary><p>The planner on this page runs in your browser and does not send your choices anywhere. See our Privacy Policy for details about site usage and cookies.</p></details>
+  <details><summary>I am unsure what to study. Where do I start?</summary><p>Start with the four questions in the direction section, then test one or two options cheaply. A school counselor, teacher or professional career adviser can also give personalised guidance.</p></details>
+  <details><summary>Can I learn a new field while working full time?</summary><p>Many people do, usually by using small, consistent study blocks and a narrow goal. The right pace depends on your circumstances, so adjust rather than copying someone else's schedule.</p></details>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="disc">
+   <h3>Disclaimer</h3>
+   <p>Stakeo provides general educational information only. It is not professional career counseling, academic, legal, financial or immigration advice, and it does not guarantee admission, employment, salary, grades or any other outcome.</p>
+   <p>Information may be incomplete or change over time. Always verify details with official sources such as schools, government agencies and employers, and consult a qualified professional for decisions specific to you. Stakeo is not affiliated with any university, employer, or government body, and is unrelated to any gambling or betting service of a similar name.</p>
+   <p>Any third-party names mentioned belong to their owners. Photos are credited to their authors on Wikimedia Commons under their respective licenses.</p>
+  </div>
+ </div>
+</section>
+
+<section style="padding-top:20px">
+ <div class="wrap">
+  <div class="eyebrow">Contact</div>
+  <h2>Get in touch</h2>
+  <div class="contact">
+   <div class="cell"><h3>Email</h3><p>contact@your-domain.com<br><small>(replace with your real address)</small></p></div>
+   <div class="cell"><h3>Business details</h3><p>Stakeo<br>Your registered address here</p></div>
+   <div class="cell"><h3>Response time</h3><p>We aim to reply to genuine questions within a few business days.</p></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="row">
+   <div><strong style="color:#fff;font-size:20px">Stakeo</strong><br>Independent educational guidance.</div>
+   <div class="links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="#faq">FAQ</a><a href="#top">Back to top</a></div>
+  </div>
+  <p>© <span id="yr">2026</span> Stakeo. All rights reserved. Content is for general education only and carries no guarantee of results.</p>
+ </div>
+</footer>
+
+<div id="cookie" role="dialog" aria-label="Cookie notice">
+ We use essential storage to remember this choice and may use cookies for basic analytics or advertising measurement. See our <a href="privacy.html">Privacy Policy</a>.
+ <div class="b"><button class="btn" id="ck-ok">Accept</button><button class="btn alt" id="ck-no">Decline</button></div>
+</div>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+var PATHS={
+ "Business & Finance":{t:"Business & Finance basics",topics:["Basic accounting and how to read a budget","Introductory economics","Spreadsheets for analysis","Business communication"],practice:"Build a monthly budget model and write a one-page explanation of your assumptions.",ask:"Do I enjoy working with numbers and organisations more than with products or people directly?"},
+ "Technology":{t:"Technology & Computing basics",topics:["How computers and the internet work","A beginner programming language","Problem decomposition and logic","Version control and documentation"],practice:"Build a small tool that solves a problem you personally have, and write a short README.",ask:"Do I enjoy figuring out why something does not work, and can I stay patient while debugging?"},
+ "Health & Care":{t:"Health & Care awareness",topics:["Basic biology and anatomy","Communication and empathy skills","Ethics and confidentiality","Entry routes and licensing rules in your country"],practice:"Volunteer or shadow where permitted, and keep a reflection journal.",ask:"Am I comfortable with responsibility, long training, and emotionally demanding situations?"},
+ "Creative & Design":{t:"Creative & Design foundations",topics:["Visual principles: layout, colour, typography","Storytelling basics","Tools used in your chosen medium","Building and presenting a portfolio"],practice:"Produce three small pieces on one theme and ask for specific feedback on each.",ask:"Am I willing to share unfinished work and improve it through critique?"},
+ "Teaching & Training":{t:"Teaching & Training foundations",topics:["How people learn","Lesson planning and clear explanation","Subject depth in your chosen topic","Qualification requirements where you live"],practice:"Teach a 10-minute lesson to a friend and collect feedback.",ask:"Do I enjoy explaining ideas and seeing others understand them?"},
+ "Trades & Technical":{t:"Trades & Technical routes",topics:["Safety fundamentals","Apprenticeship or vocational program options","Reading plans, manuals and measurements","Licensing and certification rules locally"],practice:"Talk to two practitioners about a typical working day, including its physical demands.",ask:"Do I prefer hands-on, practical problem solving to desk-based work?"}
+};
+var chipsEl=document.getElementById('chips'),resEl=document.getElementById('result');
+function show(k){
+ var p=PATHS[k];
+ Array.prototype.forEach.call(chipsEl.children,function(c){c.classList.toggle('on',c.textContent===k)});
+ var li=p.topics.map(function(x){return '<li>'+x+'</li>'}).join('');
+ resEl.innerHTML='<h4>'+p.t+'</h4><strong>Sample topics to explore</strong><ul>'+li+'</ul><p style="margin-top:10px"><strong>Practice idea:</strong> '+p.practice+'</p><p style="margin-top:8px"><strong>Ask yourself:</strong> '+p.ask+'</p><p class="note">Sample outline only. Check official course and licensing information for your country.</p>';
+}
+Object.keys(PATHS).forEach(function(k){
+ var b=document.createElement('button');b.className='chip';b.type='button';b.textContent=k;
+ b.addEventListener('click',function(){show(k)});chipsEl.appendChild(b);
+});
+resEl.innerHTML='<p style="color:#5b5a7a">Select an area above to see a sample outline.</p>';
+// cookie
+(function(){
+ var box=document.getElementById('cookie'),seen=null;
+ try{seen=localStorage.getItem('stakeo_ck')}catch(e){}
+ if(!seen){box.style.display='block'}
+ function set(v){try{localStorage.setItem('stakeo_ck',v)}catch(e){}box.style.display='none'}
+ document.getElementById('ck-ok').onclick=function(){set('1')};
+ document.getElementById('ck-no').onclick=function(){set('0')};
+})();
+</script>
+</body>
+</html>
